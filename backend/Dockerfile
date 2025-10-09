@@ -1,5 +1,5 @@
-# Use Node 20 for Vite/frontend compatibility
-FROM node:20-alpine
+# Use official Node.js image
+FROM node:20
 
 # Set working directory
 WORKDIR /app
@@ -11,7 +11,7 @@ RUN npm install --production
 # Copy backend source code
 COPY . .
 
-# Expose backend port
+# Expose port
 EXPOSE 5000
 
 # Start backend server

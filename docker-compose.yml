@@ -4,25 +4,9 @@ services:
     container_name: mern-backend
     ports:
       - "5000:5000"
-    environment:
-      - NODE_ENV=production
-      - MONGO_URI=mongodb://mongo:27017/mydb  # if you add MongoDB
-    depends_on:
-      - mongo
-
+      
   frontend:
     build: ./frontend
     container_name: mern-frontend
     ports:
-      - "3001:80"  # Host:Container (React app served by nginx on 80)
-
-  mongo:
-    image: mongo:6
-    container_name: mern-mongo
-    ports:
-      - "27017:27017"
-    volumes:
-      - mongo-data:/data/db
-
-volumes:
-  mongo-data:
+      - "3001:80"

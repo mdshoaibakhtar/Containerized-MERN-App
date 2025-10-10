@@ -16,6 +16,7 @@ spec:
       containers:
         - name: backend
           image: imdshoaibakhtar/mern-backend:v2
+          imagePullPolicy: Always
           ports:
             - containerPort: 5000
 
@@ -51,7 +52,8 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: imdshoaibakhtar/mern-frontend:v1
+          image: imdshoaibakhtar/mern-frontend:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
 
